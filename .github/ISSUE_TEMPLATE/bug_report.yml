@@ -1,0 +1,61 @@
+name: "🐛 Bug 回報 (Bug Report)"
+description: "回報腳本異常、無法轉換、影響播放或與 Lyricify / SMTC 連動的問題"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感謝回報！請盡量填寫以下資訊，並附上 F12 Console 裡 `[YTM-JA-SMTC]` 開頭的日誌以利排查。
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: 瀏覽器 / 執行環境
+      options:
+        - Chrome 網頁分頁
+        - Chrome PWA（YouTube Music 獨立視窗）
+        - Edge 網頁分頁 / PWA
+        - Firefox
+        - 其他第三方瀏覽器 / 客戶端
+    validations:
+      required: true
+
+  - type: dropdown
+    id: manager
+    attributes:
+      label: 腳本管理器
+      options:
+        - Tampermonkey
+        - Violentmonkey
+        - ScriptCat
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: 腳本版本與歌詞軟體版本
+      placeholder: "例如：腳本 v1.0.1 / Lyricify Fusion 1.3.5 (Microsoft Store)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 問題描述與重現步驟
+      description: 請說明遇到了什麼狀況，以及怎麼操作會觸發。
+      placeholder: |
+        1. 在 YouTube Music 播放 ...
+        2. Windows SMTC / Lyricify 顯示 ...
+        3. 預期結果應為 ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console 日誌（選填，但非常有幫助）
+      description: 按 F12 打開 Console，複製 `[YTM-JA-SMTC]` 相關的訊息貼在這裡。
+      render: text

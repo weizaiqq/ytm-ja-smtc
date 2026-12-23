@@ -1,0 +1,47 @@
+name: "🎵 曲名未轉換 / 轉換錯誤回報"
+description: "回報特定歌曲沒有轉成日文原名、抓錯歌曲，或歐美英文歌被誤轉成片假名"
+title: "[曲名回報] "
+labels: ["song-mismatch"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        若遇到特定歌曲轉換不正確，或西洋歌被日區轉成片假名，請填寫曲目資訊（你也可以先在油猴選單使用「✏️ 手動指定」或「🚫 排除目前歌曲」即時處理）。
+
+  - type: input
+    id: url
+    attributes:
+      label: YouTube Music 歌曲連結或 videoId
+      placeholder: "例如：https://music.youtube.com/watch?v=EWAXsIpWmaw"
+    validations:
+      required: true
+
+  - type: input
+    id: raw_meta
+    attributes:
+      label: 原本顯示的曲名與歌手
+      placeholder: "例如：Silly Terror / r-906"
+    validations:
+      required: true
+
+  - type: input
+    id: actual_output
+    attributes:
+      label: 目前腳本輸出的結果
+      placeholder: "例如：維持原英文名，或被誤轉成某個片假名／翻唱版"
+    validations:
+      required: true
+
+  - type: input
+    id: expected_output
+    attributes:
+      label: 期望輸出的正確日文原名
+      placeholder: "例如：シリーテラー"
+    validations:
+      required: true
+
+  - type: textarea
+    id: console_log
+    attributes:
+      label: Console `[YTM-JA-SMTC]` 日誌（選填）
+      render: text
