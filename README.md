@@ -14,9 +14,9 @@
 
 | 安裝方式 | 連結 | 說明 |
 | :--- | :--- | :--- |
-| **Greasy Fork（推薦）** | 👉 [前往 Greasy Fork 安裝頁面](https://greasyfork.org/zh-TW/scripts/612529-youtube-music-%E6%97%A5%E5%8D%80%E5%8E%9F%E6%9B%B2%E5%90%8D%E8%BC%B8%E5%87%BA-%E7%B5%A6-lyricify-smtc) / [一鍵直接安裝](https://update.greasyfork.org/scripts/612529/YouTube%20Music%20%E6%97%A5%E5%8D%80%E5%8E%9F%E6%9B%B2%E5%90%8D%E8%BC%B8%E5%87%BA%20%28%E7%B5%A6%20Lyricify%20%20SMTC%29.user.js) | 最方便自動更新 |
-| **GitHub 一鍵安裝（Raw）** | 👉 [點擊直接安裝 `ytm-ja-smtc.user.js`](https://raw.githubusercontent.com/weizaiqq/ytm-ja-smtc/main/ytm-ja-smtc.user.js) | 裝有油猴時點擊會直接跳出安裝確認頁 |
-| **GitHub Release 下載** | 👉 [下載最新版 Release](https://github.com/weizaiqq/ytm-ja-smtc/releases/latest/download/ytm-ja-smtc.user.js) | 適合手動備份或離線匯入 |
+| **Greasy Fork（推薦）** |  [前往 Greasy Fork 安裝頁面](https://greasyfork.org/zh-TW/scripts/612529-youtube-music-%E6%97%A5%E5%8D%80%E5%8E%9F%E6%9B%B2%E5%90%8D%E8%BC%B8%E5%87%BA-%E7%B5%A6-lyricify-smtc) / [一鍵直接安裝](https://update.greasyfork.org/scripts/612529/YouTube%20Music%20%E6%97%A5%E5%8D%80%E5%8E%9F%E6%9B%B2%E5%90%8D%E8%BC%B8%E5%87%BA%20%28%E7%B5%A6%20Lyricify%20%20SMTC%29.user.js) | 最方便自動更新 |
+| **GitHub 一鍵安裝（Raw）** |  [點擊直接安裝 `ytm-ja-smtc.user.js`](https://raw.githubusercontent.com/weizaiqq/ytm-ja-smtc/main/ytm-ja-smtc.user.js) | 裝有油猴時點擊會直接跳出安裝確認頁 |
+| **GitHub Release 下載** |  [下載最新版 Release](https://github.com/weizaiqq/ytm-ja-smtc/releases/latest/download/ytm-ja-smtc.user.js) | 適合手動備份或離線匯入 |
 
 ---
 
@@ -30,7 +30,7 @@ YouTube Music 網頁 / PWA
                     └─▶ Lyricify Fusion 自動抓到網易雲 / QQ 音樂原文歌詞
 ```
 
-* **三段式查詢引擎（完全免費、免 API Key）**：
+* **開箱即用。免配置額外api**：
   1. **YouTube Music 日區 API（`hl: "ja", gl: "JP"`）**：不帶登入 Cookie 直接以 `videoId` 精準查詢日區原名，並自動清理重複英文尾巴（如 `ピースサイン - Peace Sign` → `ピースサイン`）與中文化後綴（如 `(合作演出：...)`）。
   2. **VocaDB / UtaiteDB 備援**：當 YTM 日區仍為英文或羅馬音時，優先以 YouTube `videoId` 反查，其次比對曲名、P 主別名與曲長，涵蓋 Vocaloid／SynthV／UTAU／唱見／VTuber。
   3. **iTunes 日本區 API 備援**：補齊商業日文歌（J-Pop、動畫歌等，如 `Kaikai Kitan` → `廻廻奇譚`），並內建**防鋼琴／翻唱版誤抓**與**防歐美英文歌誤轉片假名**過濾。
@@ -58,11 +58,8 @@ YouTube Music 網頁 / PWA
 
 如果遇到腳本異常、無法觸發或特定歌曲轉換錯誤，歡迎透過以下入口提交回報：
 
-* 🐛 **[提交 Bug 回報（GitHub Issues）](https://github.com/weizaiqq/ytm-ja-smtc/issues/new?template=bug_report.yml)**
-* 🎵 **[回報曲名未轉換 / 轉換錯誤](https://github.com/weizaiqq/ytm-ja-smtc/issues/new?template=song_mismatch.yml)**
-* 📋 **[查看所有已知問題與討論](https://github.com/weizaiqq/ytm-ja-smtc/issues)**
-* 💬 **[Greasy Fork 意見回饋頁](https://greasyfork.org/zh-TW/scripts/612529-youtube-music-%E6%97%A5%E5%8D%80%E5%8E%9F%E6%9B%B2%E5%90%8D%E8%BC%B8%E5%87%BA-%E7%B5%A6-lyricify-smtc/feedback)**（沒有 GitHub 帳號可用此處）
-
+**[提交 Bug 回報（GitHub Issues）](https://github.com/weizaiqq/ytm-ja-smtc/issues/new?template=bug_report.yml)**
+**[Greasy Fork 意見回饋頁](https://greasyfork.org/zh-TW/scripts/612529-youtube-music-%E6%97%A5%E5%8D%80%E5%8E%9F%E6%9B%B2%E5%90%8D%E8%BC%B8%E5%87%BA-%E7%B5%A6-lyricify-smtc/feedback)**
 > 提示：回報時若能按 `F12` 附上 Console 裡 `[YTM-JA-SMTC]` 開頭的日誌，會大幅加快排查速度。
 
 ---
